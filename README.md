@@ -35,3 +35,14 @@ ________________________________________________________________________________
 | Top View | Bottom View | Overlay 1(AVR) | Layer 1(AVR) |
 | :---: | :---: | :---: | :---: |
 | <img src="reverse_engineering6.jpg" width="260" alt="Top view"> | <img src="reverse_engineering7.jpg" width="260" alt="Bottom view"> | <img src="reverse_engineering8.png" width="260" alt="Overlay 1"> | <img src="reverse_engineering9.png" width="260" alt="Layer 1"> |
+
+
+__________________________________________________________________________________________________________________
+
+# برد دزدگیر اماکن
+طراحی صفر تا صد شماتیک و PCB
+
+
+
+
+<img src="Alarm.jpg" width="400">
