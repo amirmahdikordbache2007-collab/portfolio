@@ -20,8 +20,8 @@
 
 | Top View | Bottom View | Overlay 1 |
 | :---: | :---: | :---: |
-| <img src="reverse_engineering.png" width="260" alt="Top view"> | <img src="./assets/reverse_engineering1.jpg" width="260" alt="Bottom view"> | <img src="./assets/reverse_engineering2.jpg" width="260" alt="Overlay 1"> |
+| <img src="reverse_engineering.jpg" width="260" alt="Top view"> | <img src="reverse_engineering1.jpg" width="260" alt="Bottom view"> | <img src="reverse_engineering2.png" width="260" alt="Overlay 1"> |
 
 | Layer 1 | Overlay 2 | Layer 2 |
 | :---: | :---: | :---: |
-| <img src="./assets/reverse_engineering3.jpg" width="260" alt="Layer 1"> | <img src="./assets/reverse_engineering4.jpg" width="260" alt="Overlay 2"> | <img src="./assets/reverse_engineering5.jpg" width="260" alt="Layer 2"> |
+| <img src="reverse_engineering3.png" width="260" alt="Layer 1"> | <img src="reverse_engineering4.png" width="260" alt="Overlay 2"> | <img src="reverse_engineering5.png" width="260" alt="Layer 2"> |
