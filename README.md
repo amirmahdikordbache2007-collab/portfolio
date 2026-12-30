@@ -29,7 +29,7 @@ ________________________________________________________________________________
 
 # مهندسی معکوس برد صنعتی
 
-| Top View | Bottom View | Overlay 1 | Layer 1 |
+| Top View | Bottom View | Overlay  | Layer  |
 | :---: | :---: | :---: | :---: |
 | <img src="reverse_engineering6.jpg" width="260" alt="Top view"> | <img src="reverse_engineering7.jpg" width="260" alt="Bottom view"> | <img src="reverse_engineering8.png" width="260" alt="Overlay 1"> | <img src="reverse_engineering9.png" width="260" alt="Layer 1"> |
 
