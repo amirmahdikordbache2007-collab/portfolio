@@ -12,3 +12,14 @@
 کنترل دو خروجی رله از طریق دستورات پیامکی
 
 <img src="gps-1.jpg" width="400">
+
+
+
+### مهندسی معکوس برد صنعتی
+
+<img src="reverse_engineering.jpg" width="200">  
+<img src="reverse_engineering1.jpg" width="200">
+<img src="reverse_engineering2.jpg" width="200">  
+<img src="reverse_engineering3.jpg" width="200">
+<img src="reverse_engineering4.jpg" width="200">  
+<img src="reverse_engineering5.jpg" width="200">
